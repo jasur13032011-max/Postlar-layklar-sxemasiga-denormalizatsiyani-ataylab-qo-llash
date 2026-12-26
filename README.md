@@ -1,0 +1,1 @@
+# Postlar-layklar-sxemasiga-denormalizatsiyani-ataylab-qo-llash
